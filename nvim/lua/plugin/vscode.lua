@@ -1,5 +1,6 @@
 vim.pack.add({ { src = "https://github.com/Mofiqul/vscode.nvim", name = "vscode" } })
 Color_util.initialize("vscode", {
+  ["@variable"] = { guifg = "#9cdcfe" },
   Normal = { guibg = "none", guifg = "none" },
   NormalFloat = { guibg = "none", guifg = "none" },
   LineNr = { guibg = "none" },
