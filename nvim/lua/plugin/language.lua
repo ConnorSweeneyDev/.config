@@ -1,4 +1,4 @@
-vim.filetype.add({ extension = { rcss = "css", rml = "html" } })
+vim.filetype.add({ extension = { rcss = "css", rml = "html", hlsl = "hlsl" } })
 vim.keymap.set("n", "<LEADER><LEADER>", function() Lua_util.source() end, { desc = "Source current lua file" })
 vim.keymap.set(
   "n",
