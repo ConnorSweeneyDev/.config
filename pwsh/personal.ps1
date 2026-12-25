@@ -10,3 +10,9 @@ function music
   update
   .\TerMusic.exe
 }
+function chess
+{
+  cd E:\Custom\TerminalChess
+  update
+  .\TerminalChess.exe
+}
